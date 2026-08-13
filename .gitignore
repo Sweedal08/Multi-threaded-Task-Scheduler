@@ -1,0 +1,6 @@
+out/
+files.txt
+build-errors.txt
+node_modules/
+.history
+*.log
